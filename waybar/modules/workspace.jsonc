@@ -1,0 +1,21 @@
+{
+  "mango/workspaces": {
+    "format": "{icon}",
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "hide-empty": true,
+    "overview-label": "󱁂",
+    "format-icons": {
+      "active": "󰮯",
+      //"default": "󰊠",
+      "urgent": "󰧵",
+      "empty": ""
+    }
+  },
+
+  "mango/layout": {
+    "format": "{}",
+    "format-S": "󰙀",
+    "format-M": "󰕰"
+  }
+}
