@@ -1,0 +1,13 @@
+{
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip-format": "Profile: {profile}\nDriver: {driver}",
+    "tooltip": true,
+    "format-icons": {
+      "default": "\uf011",
+      "performance": "\uf0e4",
+      "balanced": "\uf24e",
+      "power-saver": "\uf06c"
+    }
+  }
+}

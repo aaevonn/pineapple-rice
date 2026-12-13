@@ -20,12 +20,12 @@
   "modules-left": [
     "group/distro-group",
     "group/storage",
-    "group/system"
+    "group/system",
+    "power-profiles-daemon"
   ],
 
   "modules-center": [
-    "power-profiles-daemon",
-    "mango/workspaces",
+    "mango/workspaces"
   ],
 
   "modules-right": [
